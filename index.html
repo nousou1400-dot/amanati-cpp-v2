@@ -1,0 +1,972 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أمانتي — نسخة الهاتف</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warning': '#B45309',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#640023',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#881337',
+        'light-on-primary-container': '#FFECEE',
+        'light-secondary': '#006D30',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DDFBE3',
+        'light-on-secondary-container': '#005323',
+        'light-tertiary': '#003720',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E0F4E8',
+        'light-on-tertiary-container': '#003921',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F6',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FBDBDE',
+        'light-on-surface-variant': '#574144',
+        'light-outline': '#8A7174',
+        'light-outline-variant': '#E4D7D8',
+        'light-inverse-surface': '#30312F',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#FFB2BD',
+        'dark-primary': '#FFB2BD',
+        'dark-on-primary': '#670024',
+        'dark-primary-container': '#881337',
+        'dark-on-primary-container': '#FFECEE',
+        'dark-secondary': '#79DB8D',
+        'dark-on-secondary': '#003916',
+        'dark-secondary-container': '#005323',
+        'dark-on-secondary-container': '#C5FFCA',
+        'dark-tertiary': '#91D5AC',
+        'dark-on-tertiary': '#003921',
+        'dark-tertiary-container': '#005031',
+        'dark-on-tertiary-container': '#ACF2C7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DF',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393938',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DF',
+        'dark-surface-variant': '#574144',
+        'dark-on-surface-variant': '#DEBFC2',
+        'dark-outline': '#A58A8D',
+        'dark-outline-variant': '#574144',
+        'dark-inverse-surface': '#E4E2DF',
+        'dark-inverse-on-surface': '#30312F',
+        'dark-inverse-primary': '#AA304F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Tajawal"', 'sans-serif'],
+        'headline': ['"Tajawal"', 'sans-serif'],
+        'title': ['"Readex Pro"', 'sans-serif'],
+        'body': ['"Readex Pro"', 'sans-serif'],
+        'label': ['"Readex Pro"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    dialog::backdrop { background: rgba(27, 28, 26, 0.45); }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-surface-variant selection:text-light-primary">
+
+  <div class="min-h-[884px] flex flex-col max-w-md mx-auto bg-light-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Mobile Sticky Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <span class="w-10 h-10 rounded-lg bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined" aria-hidden="true">folder_managed</span>
+        </span>
+        <div class="min-w-0">
+          <h1 class="font-headline text-title-lg text-light-on-surface leading-tight" data-design-text-token="title-lg">أمانتي</h1>
+          <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">إدارة وثائق الأمانة</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-gutter-xs shrink-0">
+        <button id="mobileHeaderAddPageBtn" type="button" aria-label="إضافة صفحة جديدة" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs min-h-10 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_circle</span>
+          <span>صفحة جديدة</span>
+        </button>
+        <button id="mobilePagesSheetBtn" type="button" aria-label="الصفحات المخصصة" class="w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined" aria-hidden="true">layers</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="flex-1 px-gutter-md py-gutter-md pb-28 flex flex-col gap-gutter-md">
+
+      <!-- PAGE: HOME -->
+      <section id="page-home" class="page-section flex flex-col gap-gutter-md">
+        <!-- Quick Search Bar -->
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined absolute right-3 text-light-on-surface-variant pointer-events-none" aria-hidden="true">search</span>
+          <input id="mobileQuickSearch" type="search" placeholder="ابحث بالرقم، الموضوع، أو الجهة..." class="w-full pr-10 pl-gutter-md py-gutter-sm min-h-11 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+        </div>
+
+        <!-- 2x2 KPI Grid -->
+        <div class="grid grid-cols-2 gap-gutter-sm items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-light-on-surface-variant">الواردة</span>
+              <span class="w-8 h-8 rounded-md bg-light-surface-variant text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">move_to_inbox</span>
+              </span>
+            </div>
+            <strong id="countIn" class="font-headline text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">0</strong>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-light-on-surface-variant">الصادرة</span>
+              <span class="w-8 h-8 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">outbox</span>
+              </span>
+            </div>
+            <strong id="countOut" class="font-headline text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">0</strong>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-light-on-surface-variant">قيد المعالجة</span>
+              <span class="w-8 h-8 rounded-md bg-warning-container text-on-warning-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">pending_actions</span>
+              </span>
+            </div>
+            <strong id="countPending" class="font-headline text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">0</strong>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-light-on-surface-variant">الإجمالي</span>
+              <span class="w-8 h-8 rounded-md bg-light-tertiary-container text-light-on-tertiary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_copy</span>
+              </span>
+            </div>
+            <strong id="countAll" class="font-headline text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">0</strong>
+          </article>
+        </div>
+
+        <!-- Quick Actions Strip -->
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" data-goto="incoming" class="flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-11 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span>وثيقة واردة</span>
+          </button>
+          <button type="button" data-goto="outgoing" class="flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-11 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">outbox</span>
+            <span>وثيقة صادرة</span>
+          </button>
+        </div>
+
+        <!-- Recent Documents Cards -->
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-md text-light-on-surface">أحدث الوثائق</h2>
+            <div id="homeFilterChips" class="flex items-center gap-gutter-xs">
+              <button type="button" data-filter="الكل" class="chip-filter active px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">الكل</button>
+              <button type="button" data-filter="وارد" class="chip-filter px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm">وارد</button>
+              <button type="button" data-filter="صادر" class="chip-filter px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm">صادر</button>
+              <button type="button" data-filter="شكوى" class="chip-filter px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm">شكوى</button>
+            </div>
+          </div>
+          <div id="recentCardsContainer" class="flex flex-col gap-gutter-sm"></div>
+        </div>
+      </section>
+
+      <!-- PAGE: INCOMING -->
+      <section id="page-incoming" class="page-section hidden flex flex-col gap-gutter-md">
+        <div>
+          <h2 id="inPageTitle" class="font-headline text-headline-md text-light-on-surface">تسجيل وثيقة واردة</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">أدخل بيانات المراسلة المستلمة.</p>
+        </div>
+        <form id="inForm" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex flex-col gap-gutter-sm">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">الرقم التسلسلي الداخلي *</span>
+            <input id="inSerial" required placeholder="مثال: و-0045" class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">رقم الوثيقة الأصلي</span>
+            <input id="inDocNo" placeholder="الرقم المكتوب على المراسلة" class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">الجهة المرسلة *</span>
+            <input id="inSender" list="senderOptions" required placeholder="اسم المؤسسة أو الجهة" class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">تاريخ الوصول *</span>
+            <input id="inDate" type="date" required class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">موضوع الوثيقة *</span>
+            <input id="inSubject" required placeholder="مثال: طلب معلومات" class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg">المصلحة</span>
+              <select id="inService" class="w-full px-gutter-sm py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+                <option>غير محددة بعد</option>
+                <option>الإدارة العامة</option>
+                <option>المصلحة التقنية</option>
+                <option>المحاسبة</option>
+                <option>المدير</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg">الحالة</span>
+              <select id="inStatus" class="w-full px-gutter-sm py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+                <option>قيد المعالجة</option>
+                <option>في الانتظار</option>
+                <option>مكتملة</option>
+              </select>
+            </label>
+          </div>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">مكان حفظ الأصل الورقي</span>
+            <input id="inLocation" placeholder="مثال: ملف الوارد رقم 12" class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">إرفاق ملف (حتى 2 ميغابايت)</span>
+            <input id="inAttachment" type="file" accept=".pdf,.png,.jpg,.jpeg,.doc,.docx" class="w-full p-gutter-sm rounded-md bg-light-surface-container-low border border-dashed border-light-outline font-body text-label-sm">
+          </label>
+          <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <button id="inSubmitBtn" type="submit" class="flex-1 py-gutter-sm min-h-11 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">حفظ الوثيقة</button>
+            <button type="reset" class="px-gutter-md py-gutter-sm min-h-11 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg">مسح</button>
+          </div>
+        </form>
+        <div id="incomingCardsContainer" class="flex flex-col gap-gutter-sm"></div>
+      </section>
+
+      <!-- PAGE: OUTGOING -->
+      <section id="page-outgoing" class="page-section hidden flex flex-col gap-gutter-md">
+        <div>
+          <h2 id="outPageTitle" class="font-headline text-headline-md text-light-on-surface">تسجيل وثيقة صادرة</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">سجّل المراسلات الصادرة إلى الجهات الأخرى.</p>
+        </div>
+        <form id="outForm" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex flex-col gap-gutter-sm">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">الرقم التسلسلي الداخلي *</span>
+            <input id="outSerial" required placeholder="مثال: ص-0012" class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">الجهة المرسل إليها *</span>
+            <input id="outRecipient" list="senderOptions" required placeholder="اسم المؤسسة أو الجهة" class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">تاريخ الإرسال *</span>
+            <input id="outDate" type="date" required class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">موضوع الوثيقة *</span>
+            <input id="outSubject" required placeholder="موضوع المراسلة" class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg">المصلحة المُرسِلة</span>
+              <input id="outService" placeholder="الإدارة العامة" class="w-full px-gutter-sm py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg">الحالة</span>
+              <select id="outStatus" class="w-full px-gutter-sm py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+                <option>تم الإرسال</option>
+                <option>قيد التحضير</option>
+                <option>في الانتظار</option>
+              </select>
+            </label>
+          </div>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">إرفاق ملف</span>
+            <input id="outAttachment" type="file" accept=".pdf,.png,.jpg,.jpeg,.doc,.docx" class="w-full p-gutter-sm rounded-md bg-light-surface-container-low border border-dashed border-light-outline font-body text-label-sm">
+          </label>
+          <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <button id="outSubmitBtn" type="submit" class="flex-1 py-gutter-sm min-h-11 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">حفظ الصادر</button>
+            <button type="reset" class="px-gutter-md py-gutter-sm min-h-11 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg">مسح</button>
+          </div>
+        </form>
+        <div id="outgoingCardsContainer" class="flex flex-col gap-gutter-sm"></div>
+      </section>
+
+      <!-- PAGE: COMPLAINTS -->
+      <section id="page-complaints" class="page-section hidden flex flex-col gap-gutter-md">
+        <div>
+          <h2 id="cPageTitle" class="font-headline text-headline-md text-light-on-surface">الشكاوى الواردة</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">تسجيل ومتابعة الشكاوى الواردة.</p>
+        </div>
+        <form id="complaintForm" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex flex-col gap-gutter-sm">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">الرقم الداخلي *</span>
+            <input id="cSerial" required placeholder="مثال: ش/001" class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">الجهة أو الشخص المرسل *</span>
+            <input id="cSender" list="senderOptions" required placeholder="اسم الجهة أو المواطن" class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">تاريخ الاستلام *</span>
+            <input id="cDate" type="date" required class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">موضوع الشكوى *</span>
+            <input id="cSubject" required placeholder="ملخص واضح للشكوى" class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg">المصلحة المعنية</span>
+              <input id="cService" placeholder="المصلحة التقنية" class="w-full px-gutter-sm py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg">الحالة</span>
+              <select id="cStatus" class="w-full px-gutter-sm py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+                <option>قيد الانتظار</option>
+                <option>قيد المعالجة</option>
+                <option>تمت الإجابة</option>
+                <option>مغلقة</option>
+              </select>
+            </label>
+          </div>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg">إرفاق ملف</span>
+            <input id="cAttachment" type="file" accept=".pdf,.png,.jpg,.jpeg,.doc,.docx" class="w-full p-gutter-sm rounded-md bg-light-surface-container-low border border-dashed border-light-outline font-body text-label-sm">
+          </label>
+          <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <button id="cSubmitBtn" type="submit" class="flex-1 py-gutter-sm min-h-11 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">حفظ الشكوى</button>
+            <button type="reset" class="px-gutter-md py-gutter-sm min-h-11 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg">تفريغ</button>
+          </div>
+        </form>
+        <div id="complaintsCardsContainer" class="flex flex-col gap-gutter-sm"></div>
+      </section>
+
+      <!-- PAGE: ARCHIVE -->
+      <section id="page-archive" class="page-section hidden flex flex-col gap-gutter-md">
+        <div>
+          <h2 class="font-headline text-headline-md text-light-on-surface">الأرشيف والبحث</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">ابحث وصدّر السجلات أو استعد نسخة احتياطية.</p>
+        </div>
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex flex-col gap-gutter-sm">
+          <input id="archiveSearch" type="search" placeholder="ابحث برقم الوثيقة أو الموضوع أو الجهة..." class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          <div class="grid grid-cols-3 gap-gutter-xs">
+            <button id="exportCsvBtn" type="button" class="py-gutter-xs px-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">تصدير CSV</button>
+            <button id="backupJsonBtn" type="button" class="py-gutter-xs px-gutter-sm rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm">نسخة JSON</button>
+            <label class="py-gutter-xs px-gutter-sm rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-center cursor-pointer">
+              استعادة
+              <input id="restoreJsonInput" type="file" accept=".json,application/json" class="hidden">
+            </label>
+          </div>
+        </div>
+        <div id="archiveCardsContainer" class="flex flex-col gap-gutter-sm"></div>
+      </section>
+
+      <!-- PAGE: CUSTOM PAGE VIEW -->
+      <section id="page-custom-view" class="page-section hidden flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <span id="customViewIcon" class="w-10 h-10 rounded-lg bg-light-surface-variant text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined">folder_special</span>
+            </span>
+            <div class="min-w-0">
+              <h2 id="customViewTitle" class="font-headline text-headline-md text-light-on-surface truncate">صفحة مخصصة</h2>
+              <p id="customViewDesc" class="font-body text-label-sm text-light-on-surface-variant truncate"></p>
+            </div>
+          </div>
+          <button id="deleteCustomPageBtn" type="button" aria-label="حذف الصفحة" class="w-9 h-9 rounded-full bg-light-error-container text-light-on-error-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+          </button>
+        </div>
+
+        <div id="customRegisterArea" class="flex flex-col gap-gutter-md">
+          <form id="customRecordForm" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex flex-col gap-gutter-sm">
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <input id="custRecSerial" required placeholder="الرقم المرجعي *" class="w-full px-gutter-sm py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+              <input id="custRecDate" type="date" required class="w-full px-gutter-sm py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+            </div>
+            <input id="custRecSubject" required placeholder="العنوان / الموضوع *" class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <input id="custRecParty" placeholder="الجهة / المسؤول" class="w-full px-gutter-sm py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+              <select id="custRecStatus" class="w-full px-gutter-sm py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+                <option>قيد المتابعة</option>
+                <option>مكتمل</option>
+                <option>في الانتظار</option>
+              </select>
+            </div>
+            <button type="submit" class="w-full py-gutter-sm min-h-11 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">إضافة إلى الصفحة</button>
+          </form>
+          <div id="customRecordsContainer" class="flex flex-col gap-gutter-sm"></div>
+        </div>
+
+        <div id="customNotesArea" class="hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex flex-col gap-gutter-sm">
+          <textarea id="customNotesInput" rows="8" placeholder="اكتب ملاحظاتك هنا..." class="w-full p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none"></textarea>
+          <button id="saveCustomNotesBtn" type="button" class="w-full py-gutter-sm min-h-11 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">حفظ الملاحظات</button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav aria-label="التنقل السفلي" class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-xs py-gutter-xs grid grid-cols-5 gap-gutter-xs">
+      <button type="button" data-page="home" class="m-nav-btn active flex flex-col items-center justify-center py-gutter-xs rounded-lg text-light-primary bg-light-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+        <span class="font-label text-label-sm">الرئيسية</span>
+      </button>
+      <button type="button" data-page="incoming" class="m-nav-btn flex flex-col items-center justify-center py-gutter-xs rounded-lg text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">move_to_inbox</span>
+        <span class="font-label text-label-sm">الواردة</span>
+      </button>
+      <button type="button" data-page="outgoing" class="m-nav-btn flex flex-col items-center justify-center py-gutter-xs rounded-lg text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">outbox</span>
+        <span class="font-label text-label-sm">الصادرة</span>
+      </button>
+      <button type="button" data-page="complaints" class="m-nav-btn flex flex-col items-center justify-center py-gutter-xs rounded-lg text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">report_problem</span>
+        <span class="font-label text-label-sm">الشكاوى</span>
+      </button>
+      <button type="button" data-page="archive" class="m-nav-btn flex flex-col items-center justify-center py-gutter-xs rounded-lg text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">inventory_2</span>
+        <span class="font-label text-label-sm">الأرشيف</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Shared Datalist -->
+  <datalist id="senderOptions">
+    <option value="الولاية"></option>
+    <option value="المديرية العامة"></option>
+    <option value="المحاسبة"></option>
+    <option value="المديرية التقنية"></option>
+    <option value="البلدية"></option>
+    <option value="الخزينة"></option>
+  </datalist>
+
+  <!-- MODAL: Custom Pages Drawer/Sheet -->
+  <dialog id="pagesListModal" aria-labelledby="pagesListTitle" class="w-full max-w-sm rounded-xl bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 shadow-xl">
+    <header class="flex items-center justify-between p-gutter-md border-b border-light-outline-variant">
+      <h2 id="pagesListTitle" class="font-headline text-title-lg">صفحاتي المخصصة</h2>
+      <button id="closePagesListModal" type="button" aria-label="إغلاق" class="w-9 h-9 rounded-full bg-light-surface-container-low flex items-center justify-center">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div id="mobileCustomPagesList" class="p-gutter-md flex flex-col gap-gutter-sm"></div>
+    <footer class="p-gutter-md border-t border-light-outline-variant bg-light-surface-container-low">
+      <button id="sheetAddPageBtn" type="button" class="w-full py-gutter-sm min-h-11 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg flex items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined" aria-hidden="true">add_circle</span>
+        <span>إضافة صفحة جديدة</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <!-- MODAL: Add Custom Page -->
+  <dialog id="addPageModal" aria-labelledby="addPageModalTitle" class="w-full max-w-sm rounded-xl bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 shadow-xl">
+    <form id="addPageForm" method="dialog">
+      <header class="flex items-center justify-between p-gutter-md border-b border-light-outline-variant">
+        <h2 id="addPageModalTitle" class="font-headline text-title-lg">إضافة صفحة جديدة</h2>
+        <button id="closeAddPageModal" type="button" aria-label="إغلاق" class="w-9 h-9 rounded-full bg-light-surface-container-low flex items-center justify-center">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <div class="p-gutter-md flex flex-col gap-gutter-sm">
+        <input id="newPageTitle" required placeholder="اسم الصفحة * (مثال: القرارات)" class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+        <input id="newPageDesc" placeholder="وصف مختصر" class="w-full px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+        <div class="grid grid-cols-2 gap-gutter-xs">
+          <label class="flex items-center gap-gutter-xs p-gutter-sm rounded-md border border-light-outline-variant bg-light-surface-container-low">
+            <input type="radio" name="newPageType" value="register" checked class="text-light-primary">
+            <span class="font-label text-label-sm">سجل بيانات</span>
+          </label>
+          <label class="flex items-center gap-gutter-xs p-gutter-sm rounded-md border border-light-outline-variant bg-light-surface-container-low">
+            <input type="radio" name="newPageType" value="notes" class="text-light-primary">
+            <span class="font-label text-label-sm">ملاحظات حرة</span>
+          </label>
+        </div>
+      </div>
+      <footer class="flex items-center justify-end gap-gutter-sm p-gutter-md border-t border-light-outline-variant bg-light-surface-container-low">
+        <button id="cancelAddPageBtn" type="button" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm">إلغاء</button>
+        <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">إنشاء</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- MODAL: Document Detail -->
+  <dialog id="docDetailModal" aria-labelledby="docDetailTitle" class="w-full max-w-sm rounded-xl bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 shadow-xl">
+    <header class="flex items-start justify-between p-gutter-md border-b border-light-outline-variant">
+      <div>
+        <span id="docDetailBadge" class="inline-block px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm mb-gutter-xs">وارد</span>
+        <h2 id="docDetailTitle" class="font-headline text-title-lg text-light-on-surface">تفاصيل</h2>
+      </div>
+      <button id="closeDocDetailModal" type="button" aria-label="إغلاق" class="w-9 h-9 rounded-full bg-light-surface-container-low flex items-center justify-center">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div id="docDetailBody" class="p-gutter-md flex flex-col gap-gutter-sm"></div>
+    <footer class="flex items-center justify-between p-gutter-md border-t border-light-outline-variant bg-light-surface-container-low">
+      <button id="detailDeleteBtn" type="button" class="px-gutter-md py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">حذف</button>
+      <button id="detailEditBtn" type="button" class="px-gutter-lg py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">تعديل</button>
+    </footer>
+  </dialog>
+
+  <!-- Toast -->
+  <div id="toast" role="status" aria-live="polite" class="hidden fixed bottom-20 left-4 right-4 max-w-sm mx-auto z-50 px-gutter-md py-gutter-sm rounded-full bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-sm shadow-lg flex items-center justify-center gap-gutter-xs">
+    <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">check_circle</span>
+    <span id="toastMsg">تم الحفظ</span>
+  </div>
+
+  <script>
+    (function () {
+      const DOCS_KEY = 'amanati_documents_v2';
+      const PAGES_KEY = 'amanati_custom_pages_v1';
+      const today = new Date().toISOString().slice(0, 10);
+
+      const SEED_DOCS = [
+        { type: 'وارد', serial: 'و-0041', docNo: '1842/26', sender: 'الولاية', date: '2026-12-27', subject: 'تعليمة حول الرقمنة الإدارية وتحديث السجلات', service: 'الإدارة العامة', status: 'مكتملة', location: 'ملف الوارد رقم 14' },
+        { type: 'وارد', serial: 'و-0042', docNo: '903/26', sender: 'البلدية', date: '2026-12-28', subject: 'طلب رخصة صيانة الشبكة الداخلية للملحقة', service: 'المصلحة التقنية', status: 'قيد المعالجة', location: 'ملف الوارد رقم 14' },
+        { type: 'صادر', serial: 'ص-0018', docNo: '214/أ', sender: 'الخزينة', date: '2026-12-26', subject: 'إرسال كشف الاعتمادات المالية للثلاثي الرابع', service: 'المحاسبة', status: 'تم الإرسال', location: '' },
+        { type: 'شكوى', serial: 'ش/012', docNo: '44/ش', sender: 'مواطن — حي النور', date: '2026-12-28', subject: 'تأخر الرد على طلب ربط العداد الإداري', service: 'المصلحة التقنية', status: 'قيد الانتظار', location: 'ملف الشكاوى 03' }
+      ];
+
+      const SEED_PAGES = [
+        { id: 'decisions', title: 'القرارات الإدارية', desc: 'سجل القرارات المعتمدة', icon: 'gavel', template: 'register', records: [{ serial: 'ق-009', date: '2026-12-22', subject: 'تنظيم مداومة نهاية السنة', party: 'المدير العام', status: 'مكتمل' }], notes: '' }
+      ];
+
+      function safeRead(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          if (!raw) return fallback;
+          const p = JSON.parse(raw);
+          return Array.isArray(p) ? p : fallback;
+        } catch (e) { return fallback; }
+      }
+      function safeWrite(key, val) {
+        try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+      }
+
+      const PHP_API_URL = '/api/api.php';
+      async function syncToPhp(action, payload) {
+        try {
+          const res = await fetch(`${PHP_API_URL}?action=${encodeURIComponent(action)}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          if (!res.ok) return null;
+          return await res.json();
+        } catch (e) { return null; }
+      }
+
+      async function loadFromPhp() {
+        try {
+          const res = await fetch(`${PHP_API_URL}?action=list_documents`);
+          if (res.ok) {
+            const json = await res.json();
+            if (json && json.success && Array.isArray(json.data) && json.data.length) {
+              const catMap = { incoming: 'وارد', outgoing: 'صادر', complaint: 'شكوى' };
+              docs = json.data.map(r => ({
+                type: catMap[r.category] || 'وارد',
+                serial: r.serial_no,
+                docNo: '',
+                sender: r.sender_or_target || '',
+                date: r.doc_date || today,
+                subject: r.subject,
+                service: r.department || '',
+                status: r.status || 'قيد المعالجة',
+                location: ''
+              }));
+              safeWrite(DOCS_KEY, docs);
+              renderAll();
+            }
+          }
+        } catch (e) {}
+      }
+
+      let docs = safeRead(DOCS_KEY, null) || SEED_DOCS.slice();
+      let customPages = safeRead(PAGES_KEY, null) || JSON.parse(JSON.stringify(SEED_PAGES));
+      let currentCustomPageId = null;
+      let homeFilter = 'الكل';
+      let editingDocKey = null;
+
+      ['inDate', 'outDate', 'cDate', 'custRecDate'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.value = today;
+      });
+
+      function esc(s) {
+        return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+      }
+
+      function showToast(msg) {
+        const t = document.getElementById('toast');
+        document.getElementById('toastMsg').textContent = msg;
+        t.classList.remove('hidden');
+        clearTimeout(t._timer);
+        t._timer = setTimeout(() => t.classList.add('hidden'), 2800);
+      }
+
+      function statusBadge(status) {
+        if (['مكتملة', 'تم الإرسال', 'تمت الإجابة', 'مغلقة', 'مكتمل'].includes(status)) {
+          return `<span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">${esc(status)}</span>`;
+        }
+        if (['قيد المعالجة', 'قيد التحضير', 'قيد المتابعة'].includes(status)) {
+          return `<span class="px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">${esc(status)}</span>`;
+        }
+        return `<span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">${esc(status || 'في الانتظار')}</span>`;
+      }
+
+      function showPage(pageId, customId = null) {
+        currentCustomPageId = customId;
+        document.querySelectorAll('.page-section').forEach(s => s.classList.add('hidden'));
+        const target = document.getElementById('page-' + pageId);
+        if (target) target.classList.remove('hidden');
+
+        document.querySelectorAll('.m-nav-btn').forEach(b => {
+          const active = b.dataset.page === pageId;
+          b.classList.toggle('text-light-primary', active);
+          b.classList.toggle('bg-light-surface-variant', active);
+          b.classList.toggle('text-light-on-surface-variant', !active);
+        });
+
+        if (pageId === 'custom-view' && customId) renderCustomPageView(customId);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      document.querySelectorAll('.m-nav-btn').forEach(b => b.addEventListener('click', () => showPage(b.dataset.page)));
+      document.querySelectorAll('[data-goto]').forEach(b => b.addEventListener('click', () => showPage(b.dataset.goto)));
+
+      function renderCards(containerId, items) {
+        const el = document.getElementById(containerId);
+        if (!el) return;
+        if (!items.length) {
+          el.innerHTML = `<div class="p-gutter-lg text-center rounded-xl bg-light-surface-container-lowest border border-dashed border-light-outline-variant font-body text-body-md text-light-on-surface-variant">لا توجد وثائق مطابقة.</div>`;
+          return;
+        }
+        el.innerHTML = items.map(d => {
+          const key = encodeURIComponent(d.type + '|' + d.serial);
+          return `
+            <article data-doc-key="${key}" class="doc-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex flex-col gap-gutter-xs cursor-pointer">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary">${esc(d.type)} • ${esc(d.serial)}</span>
+                ${statusBadge(d.status)}
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface">${esc(d.subject)}</h3>
+              <div class="flex items-center justify-between font-label text-label-sm text-light-on-surface-variant pt-gutter-xs border-t border-light-outline-variant">
+                <span>${esc(d.sender)}</span>
+                <span class="font-mono tabular-nums">${esc(d.date)}</span>
+              </div>
+            </article>`;
+        }).join('');
+        el.querySelectorAll('.doc-card').forEach(c => c.addEventListener('click', () => openDocDetail(c.dataset.docKey)));
+      }
+
+      function renderAll() {
+        document.getElementById('countIn').textContent = docs.filter(d => d.type === 'وارد').length;
+        document.getElementById('countOut').textContent = docs.filter(d => d.type === 'صادر').length;
+        document.getElementById('countPending').textContent = docs.filter(d => ['قيد المعالجة', 'في الانتظار', 'قيد الانتظار', 'قيد التحضير'].includes(d.status)).length;
+        document.getElementById('countAll').textContent = docs.length;
+
+        const homeItems = (homeFilter === 'الكل' ? docs : docs.filter(d => d.type === homeFilter)).slice(0, 6);
+        renderCards('recentCardsContainer', homeItems);
+        renderCards('incomingCardsContainer', docs.filter(d => d.type === 'وارد'));
+        renderCards('outgoingCardsContainer', docs.filter(d => d.type === 'صادر'));
+        renderCards('complaintsCardsContainer', docs.filter(d => d.type === 'شكوى'));
+
+        const q = (document.getElementById('archiveSearch').value || '').trim().toLowerCase();
+        renderCards('archiveCardsContainer', docs.filter(d => !q || Object.values(d).some(v => String(v || '').toLowerCase().includes(q))));
+      }
+
+      document.querySelectorAll('#homeFilterChips .chip-filter').forEach(btn => {
+        btn.addEventListener('click', () => {
+          homeFilter = btn.dataset.filter;
+          document.querySelectorAll('#homeFilterChips .chip-filter').forEach(b => {
+            const active = b === btn;
+            b.classList.toggle('bg-light-primary', active);
+            b.classList.toggle('text-light-on-primary', active);
+            b.classList.toggle('bg-light-surface-container-lowest', !active);
+            b.classList.toggle('text-light-on-surface', !active);
+          });
+          renderAll();
+        });
+      });
+
+      document.getElementById('mobileQuickSearch').addEventListener('input', e => {
+        document.getElementById('archiveSearch').value = e.target.value;
+        if (e.target.value.trim()) showPage('archive');
+        renderAll();
+      });
+      document.getElementById('archiveSearch').addEventListener('input', renderAll);
+
+      // Forms
+      document.getElementById('inForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const val = id => document.getElementById(id).value.trim();
+        const item = { type: 'وارد', serial: val('inSerial'), docNo: val('inDocNo'), sender: val('inSender'), date: val('inDate'), subject: val('inSubject'), service: val('inService'), status: val('inStatus'), location: val('inLocation') };
+        docs.unshift(item);
+        safeWrite(DOCS_KEY, docs);
+        syncToPhp('add_document', { category: 'incoming', serial_no: item.serial, subject: item.subject, sender_or_target: item.sender, department: item.service, status: item.status, doc_date: item.date });
+        e.target.reset();
+        document.getElementById('inDate').value = today;
+        renderAll();
+        showToast('تم حفظ الوثيقة الواردة');
+      });
+
+      document.getElementById('outForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const val = id => document.getElementById(id).value.trim();
+        const item = { type: 'صادر', serial: val('outSerial'), docNo: '', sender: val('outRecipient'), date: val('outDate'), subject: val('outSubject'), service: val('outService'), status: val('outStatus'), location: '' };
+        docs.unshift(item);
+        safeWrite(DOCS_KEY, docs);
+        syncToPhp('add_document', { category: 'outgoing', serial_no: item.serial, subject: item.subject, sender_or_target: item.sender, department: item.service, status: item.status, doc_date: item.date });
+        e.target.reset();
+        document.getElementById('outDate').value = today;
+        renderAll();
+        showToast('تم حفظ الوثيقة الصادرة');
+      });
+
+      document.getElementById('complaintForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const val = id => document.getElementById(id).value.trim();
+        const item = { type: 'شكوى', serial: val('cSerial'), docNo: '', sender: val('cSender'), date: val('cDate'), subject: val('cSubject'), service: val('cService'), status: val('cStatus'), location: '' };
+        docs.unshift(item);
+        safeWrite(DOCS_KEY, docs);
+        syncToPhp('add_document', { category: 'complaint', serial_no: item.serial, subject: item.subject, sender_or_target: item.sender, department: item.service, status: item.status, doc_date: item.date });
+        e.target.reset();
+        document.getElementById('cDate').value = today;
+        renderAll();
+        showToast('تم حفظ الشكوى');
+      });
+
+      // Detail modal
+      const docDetailModal = document.getElementById('docDetailModal');
+      function openDocDetail(encoded) {
+        const [type, serial] = decodeURIComponent(encoded).split('|');
+        const d = docs.find(x => x.type === type && x.serial === serial);
+        if (!d) return;
+        document.getElementById('docDetailBadge').textContent = d.type + ' • ' + d.serial;
+        document.getElementById('docDetailTitle').textContent = d.subject;
+        document.getElementById('docDetailBody').innerHTML = `
+          <div class="grid grid-cols-2 gap-gutter-sm bg-light-surface-container-low p-gutter-sm rounded-lg">
+            <div><span class="font-label text-label-sm text-light-on-surface-variant block">الجهة</span><span class="font-body text-body-md">${esc(d.sender)}</span></div>
+            <div><span class="font-label text-label-sm text-light-on-surface-variant block">التاريخ</span><span class="font-mono text-mono-md tabular-nums">${esc(d.date)}</span></div>
+            <div><span class="font-label text-label-sm text-light-on-surface-variant block">المصلحة</span><span class="font-body text-body-md">${esc(d.service || '—')}</span></div>
+            <div><span class="font-label text-label-sm text-light-on-surface-variant block">الحالة</span><div class="mt-gutter-xs">${statusBadge(d.status)}</div></div>
+          </div>`;
+        document.getElementById('detailDeleteBtn').onclick = () => {
+          docs = docs.filter(x => !(x.type === type && x.serial === serial));
+          safeWrite(DOCS_KEY, docs);
+          docDetailModal.close();
+          renderAll();
+          showToast('تم حذف السجل');
+        };
+        document.getElementById('detailEditBtn').onclick = () => {
+          docDetailModal.close();
+          showPage(type === 'وارد' ? 'incoming' : type === 'صادر' ? 'outgoing' : 'complaints');
+        };
+        docDetailModal.showModal();
+      }
+      document.getElementById('closeDocDetailModal').addEventListener('click', () => docDetailModal.close());
+
+      // Custom Pages Sheet & Creation
+      const pagesListModal = document.getElementById('pagesListModal');
+      const addPageModal = document.getElementById('addPageModal');
+
+      function openPagesSheet() {
+        const list = document.getElementById('mobileCustomPagesList');
+        list.innerHTML = customPages.length ? customPages.map(p => `
+          <button type="button" data-open-p="${p.id}" class="flex items-center justify-between w-full p-gutter-sm rounded-lg bg-light-surface-container-low border border-light-outline-variant text-right">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary">${esc(p.icon)}</span>
+              <span class="font-label text-label-lg">${esc(p.title)}</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface-variant">${p.template === 'register' ? p.records.length : 'ملاحظات'}</span>
+          </button>
+        `).join('') : `<p class="font-body text-body-md text-light-on-surface-variant text-center">لا توجد صفحات مخصصة بعد.</p>`;
+        list.querySelectorAll('[data-open-p]').forEach(b => b.addEventListener('click', () => {
+          pagesListModal.close();
+          showPage('custom-view', b.dataset.openP);
+        }));
+        pagesListModal.showModal();
+      }
+
+      document.getElementById('mobilePagesSheetBtn').addEventListener('click', openPagesSheet);
+      document.getElementById('closePagesListModal').addEventListener('click', () => pagesListModal.close());
+      document.getElementById('mobileHeaderAddPageBtn').addEventListener('click', () => addPageModal.showModal());
+      document.getElementById('sheetAddPageBtn').addEventListener('click', () => { pagesListModal.close(); addPageModal.showModal(); });
+      document.getElementById('closeAddPageModal').addEventListener('click', () => addPageModal.close());
+      document.getElementById('cancelAddPageBtn').addEventListener('click', () => addPageModal.close());
+
+      document.getElementById('addPageForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const title = document.getElementById('newPageTitle').value.trim();
+        if (!title) return;
+        const page = {
+          id: 'page_' + Date.now(),
+          title,
+          desc: document.getElementById('newPageDesc').value.trim() || 'صفحة مخصصة',
+          icon: 'folder_special',
+          template: document.querySelector('input[name="newPageType"]:checked').value,
+          records: [],
+          notes: ''
+        };
+        customPages.push(page);
+        safeWrite(PAGES_KEY, customPages);
+        syncToPhp('add_custom_page', { title: page.title, icon_name: page.icon, description: page.desc });
+        addPageModal.close();
+        e.target.reset();
+        showPage('custom-view', page.id);
+        showToast(`تمت إضافة «${title}»`);
+      });
+
+      function renderCustomPageView(id) {
+        const p = customPages.find(x => x.id === id);
+        if (!p) return;
+        document.getElementById('customViewTitle').textContent = p.title;
+        document.getElementById('customViewDesc').textContent = p.desc;
+        if (p.template === 'register') {
+          document.getElementById('customRegisterArea').classList.remove('hidden');
+          document.getElementById('customNotesArea').classList.add('hidden');
+          document.getElementById('customRecordsContainer').innerHTML = p.records.map(r => `
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-md text-light-primary">${esc(r.serial)}</span>
+                ${statusBadge(r.status)}
+              </div>
+              <h3 class="font-title text-title-md">${esc(r.subject)}</h3>
+              <div class="flex items-center justify-between font-label text-label-sm text-light-on-surface-variant">
+                <span>${esc(r.party || '—')}</span>
+                <span class="font-mono tabular-nums">${esc(r.date)}</span>
+              </div>
+            </article>`).join('') || `<p class="text-center font-body text-body-md text-light-on-surface-variant p-gutter-md">لا توجد سجلات بعد.</p>`;
+        } else {
+          document.getElementById('customRegisterArea').classList.add('hidden');
+          document.getElementById('customNotesArea').classList.remove('hidden');
+          document.getElementById('customNotesInput').value = p.notes || '';
+        }
+      }
+
+      document.getElementById('customRecordForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const p = customPages.find(x => x.id === currentCustomPageId);
+        if (!p) return;
+        p.records.unshift({
+          serial: document.getElementById('custRecSerial').value.trim(),
+          date: document.getElementById('custRecDate').value,
+          subject: document.getElementById('custRecSubject').value.trim(),
+          party: document.getElementById('custRecParty').value.trim(),
+          status: document.getElementById('custRecStatus').value
+        });
+        safeWrite(PAGES_KEY, customPages);
+        e.target.reset();
+        document.getElementById('custRecDate').value = today;
+        renderCustomPageView(p.id);
+        showToast('تمت الإضافة');
+      });
+
+      document.getElementById('saveCustomNotesBtn').addEventListener('click', () => {
+        const p = customPages.find(x => x.id === currentCustomPageId);
+        if (!p) return;
+        p.notes = document.getElementById('customNotesInput').value;
+        safeWrite(PAGES_KEY, customPages);
+        showToast('تم حفظ الملاحظات');
+      });
+
+      document.getElementById('deleteCustomPageBtn').addEventListener('click', () => {
+        customPages = customPages.filter(x => x.id !== currentCustomPageId);
+        safeWrite(PAGES_KEY, customPages);
+        showPage('home');
+        showToast('تم حذف الصفحة');
+      });
+
+      renderAll();
+      loadFromPhp();
+    })();
+  </script>
+
+
+</body></html>

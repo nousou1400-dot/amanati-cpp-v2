@@ -1,0 +1,26 @@
+CREATE DATABASE IF NOT EXISTS amanati CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE amanati;
+CREATE TABLE IF NOT EXISTS documents (
+ id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ category ENUM('incoming','outgoing','complaint') NOT NULL,
+ serial_no VARCHAR(100) NOT NULL, doc_no VARCHAR(150) NULL,
+ subject VARCHAR(500) NOT NULL, sender_or_target VARCHAR(255) NOT NULL,
+ department VARCHAR(255) NULL, status VARCHAR(100) NOT NULL DEFAULT 'قيد المعالجة',
+ doc_date DATE NOT NULL, paper_location VARCHAR(500) NULL, attachment_path VARCHAR(500) NULL,
+ created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+ updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+ UNIQUE KEY uq_category_serial(category,serial_no), KEY idx_doc_date(doc_date)
+) ENGINE=InnoDB;
+CREATE TABLE IF NOT EXISTS custom_pages (
+ id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY, page_key VARCHAR(100) NOT NULL UNIQUE,
+ title VARCHAR(200) NOT NULL, icon_name VARCHAR(100) NOT NULL DEFAULT 'folder_special',
+ description VARCHAR(500) NULL, template ENUM('register','notes') NOT NULL DEFAULT 'register',
+ notes MEDIUMTEXT NULL, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
+CREATE TABLE IF NOT EXISTS custom_page_records (
+ id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY, page_id BIGINT UNSIGNED NOT NULL,
+ serial_no VARCHAR(100) NOT NULL, record_date DATE NOT NULL, subject VARCHAR(500) NOT NULL,
+ party VARCHAR(255) NULL, status VARCHAR(100) NOT NULL DEFAULT 'قيد المتابعة',
+ created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+ CONSTRAINT fk_custom_records_page FOREIGN KEY(page_id) REFERENCES custom_pages(id) ON DELETE CASCADE
+) ENGINE=InnoDB;
